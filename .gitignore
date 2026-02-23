@@ -1,0 +1,12 @@
+# Local / IDE
+.DS_Store
+Thumbs.db
+*.log
+.env
+.env.*
+!.env.example
+
+# No secrets or private config
+*.pem
+*.key
+secrets/
